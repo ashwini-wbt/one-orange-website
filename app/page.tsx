@@ -1,4 +1,5 @@
 import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 import Hero from "@/components/sections/Hero";
 import BrandLogos from "@/components/sections/BrandLogos";
 import Testimonials from "@/components/sections/Testimonials";
@@ -20,11 +21,7 @@ export default function Home() {
         <TrustedBy /> {/* Added Here */}
       </div>
       
-      <footer className="py-12 border-t border-gray-100 mt-auto bg-white">
-        <div className="text-center text-gray-400 text-sm">
-          © 2026 OneOrange. All rights reserved.
-        </div>
-      </footer>
+      <Footer />
     </main>
   );
 }
