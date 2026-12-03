@@ -18,7 +18,7 @@ export function LegalSection({ title, children }: { title: string; children: Rea
   );
 }
 
-export default function LegalPage({ title, description, children }: { title: string; description: string; children: ReactNode }) {
+export default function LegalPage({ title, description, updated = "September 29, 2026", children }: { title: string; description: string; updated?: string; children: ReactNode }) {
   return (
     <div className="flex min-h-screen flex-col bg-white">
       <Header />
@@ -28,7 +28,7 @@ export default function LegalPage({ title, description, children }: { title: str
           <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-brand-orange">OneOrange · Legal</p>
           <h1 className="font-heading text-4xl leading-tight text-brand-dark sm:text-5xl">{title}</h1>
           <p className="mt-5 text-lg leading-8 text-gray-600">{description}</p>
-          <p className="mt-5 text-sm text-gray-500">Last updated: September 29, 2026</p>
+          <p className="mt-5 text-sm text-gray-500">Last updated: {updated}</p>
         </div>
         <div className="space-y-10">{children}</div>
         <aside className="mt-12 rounded-2xl border border-orange-100 bg-orange-50 p-6">
